@@ -85,6 +85,7 @@ async def yeni_mesaj(event):
         print("MARKA YOK: Orijinal mesaj gönderilecek.")
 
     # 4. HEDEF GRUBA GÖNDER
+    yeni_mesaj += "\n\n@iyibabasohbet @iyibabaduyuru"
     try:
         await client.send_message(
             TARGET_ID,
