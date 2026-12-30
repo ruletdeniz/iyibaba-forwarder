@@ -8,9 +8,8 @@ from telethon.sessions import StringSession
 
 # TELEGRAM BİLGİLERİ
 api_id = 39506148
-api_hash = os.environ["fa14b2a2eed31508a77efd24054ccb8f"]
-session_string = os.environ["1ApWapzMBux5LCLHoiOqNoEfqMSozRlS2SM3qVdXiCX1OKjqis7_7yVlrTvh0RgFMvkoGWFKEb2l5qhgh-zSopRCXrBixPEgfG85WwPWRPuSiUB7FVl-vZgZlyuBtNn25zz4OsxTc-mMa_KSQZnMMKjqyxZrOREI82FuRKcJpEFD8TGizj-8KhQvTA8-ZmQTY5TOGGgg2luQiisvsT24QF6_RqvaLpU3oLzl2-tK8A0dQsWs5ZA4LyqtA81PvGdP0Brc1DgBWsWhrJCku-LNWFtlaayXhWNe9gzSVnYtB4GjdNoPLPfu8EIOSRgzn6K80V6bqQr-Of8aAlN3A-a0BnKVcTqrxwNk"]
-
+api_hash = os.environ["API_HASH"]
+session_string = os.environ["TELEGRAM_SESSION"]
 # TELEGRAM BAĞLANTISI
 client = TelegramClient(
     StringSession(session_string),
